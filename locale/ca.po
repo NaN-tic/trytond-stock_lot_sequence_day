@@ -17,3 +17,11 @@ msgstr "YYMMDD (any de 2 dígits)"
 msgctxt "field:ir.sequence,type:"
 msgid "YYYYMMDD (4-digit year)"
 msgstr "YYYYMMDD (any de 4 dígits)"
+
+msgctxt "help:ir.sequence,day_change_time:"
+msgid "Time from which the next day is used for the sequence."
+msgstr "Hora a partir de la qual la seqüència usa el dia següent."
+
+msgctxt "model:ir.sequence,name:sequence_lot_day"
+msgid "Lot Day"
+msgstr "Dia del lot"
